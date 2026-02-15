@@ -1,0 +1,284 @@
+/* header */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Montserrat-Medium;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: rgb(33, 37, 41);
+}
+
+/* header */
+.head {
+    height: 70px;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    background-color: #EFE3D5;
+    position: fixed;
+    top: 0;
+
+
+}
+
+
+.left {
+    height: inherit;
+    width: 20%;
+
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.logo {
+    height: 30px;
+    width: 40%;
+    margin-right: 5px;
+
+}
+
+.mid {
+    height: inherit;
+    width: 65%;
+
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(33, 37, 41);
+
+}
+
+.right {
+    height: inherit;
+    width: 15%;
+    /* border: 2px solid green; */
+    border-bottom-left-radius: 25px;
+}
+
+.nav {
+    text-decoration: none;
+    font-family: Montserrat-Medium;
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 21px;
+    color: rgb(33, 37, 41);
+}
+
+.nav:hover {
+    color: #F16341;
+}
+
+/* main */
+.one12{
+    height: 500px;
+    width: 100%;
+    /* border: 2px solid red; */
+    margin-top: 70px;
+    display: flex;
+    background-color: #EFE3D5;
+}
+.lftone{
+    height: inherit;
+    width: 50%;
+    /* border: 2px solid green; */
+    padding:80px;
+    
+}
+.lftone h1{
+    margin-top: 150px;
+    font-size: 45px;
+    font-weight: 900;
+    margin-left: 100px;
+}
+.lftone p{
+    font-size: 20px;
+     margin-left: 100px;
+}
+.rgtone{
+    height: inherit;
+    width: 50%;
+    /* border: 2px solid green; */
+}
+.rgtphoto{
+    height: 400px;
+    width: 50%;
+    /* border: 2px solid orange; */
+    margin: 30px 160px;
+}
+
+.two12{
+    height: 100px;
+    width: 80%;
+    /* border: 2px solid red; */
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    margin: 40px auto;
+    background-color: #335558;
+}
+.lft2{
+    height: inherit;
+    width: 50%;
+    /* border: 2px solid black; */
+    border-radius: 30px;
+    padding: 20px;
+
+}
+.lft2 h3{
+    color: white;
+    font-weight: 800;
+}
+.lft2 p{
+    color: white;
+}
+
+.rgt2{
+    height: inherit;
+    width: 20%;
+    /* border: 2px solid black; */
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.rgt2 button{
+    height: 60px;
+    width: 60%;
+    background-color: orangered;
+    color: #EFE3D5;
+    border-radius: 20px;
+    border: none;   
+}
+
+
+.three12{
+    height: 350px;
+    width: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    margin: 20px auto;
+}
+.up12{
+    height: 350px;
+    width: 50%;
+    /* border: 2px solid green; */
+}
+.down12{
+    height: 350px;
+    width: 50%;
+    /* border: 2px solid green; */
+    
+
+}
+.up13{
+    height: 350px;
+    width: 50%;
+    /* border: 2px solid green; */
+
+}
+.down13{
+    height: 350px;
+    width: 50%;
+    /* border: 2px solid green; */
+
+}
+.up13 h2{
+    padding: 20px;
+    color: #F16341;
+}
+.up13 p{
+   margin-top: 5px;
+   margin-left: 20px;
+   color: #4C3935;
+}
+.up12photo{
+    height: 300px;
+    width: 90%;
+    /* border: 2px solid black; */
+    margin: 20px 30px;
+    border-radius: 20px;
+}
+.down12 h2{
+    padding: 20px;
+    color: #F16341;
+}
+.down12 p{
+   margin-top: 5px;
+   margin-left: 20px;
+   color: #4C3935;
+}
+
+
+.but10 {
+    height: 30px;
+    width: 20%;
+    background-color: #335558;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 5px 5px orangered;
+    border: none;
+    color: white;
+}
+
+
+
+
+
+/* footer */
+.foot {
+    margin-top: 200px;
+    height: 400px;
+    width: 100%;
+    background-color: #4C3935;
+    display: flex;
+
+    font-family: Montserrat-Medium;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 21px;
+    color: white;
+}
+
+.m12 {
+    color: #F16341;
+}
+
+.left5 {
+    height: 400px;
+    width: 30%;
+    /* border: 2px solid red; */
+
+}
+
+.lg {
+    height: 80px;
+    width: 250px;
+    margin-top: 25px;
+    margin-left: 120px;
+}
+
+.right5 {
+    height: 400px;
+    width: 70%;
+    /* border: 2px solid green; */
+    padding: 50px;
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+
+.logo6 {
+    height: inherit;
+    width: 100%;
+}

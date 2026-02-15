@@ -1,0 +1,585 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Montserrat-Medium;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: rgb(33, 37, 41);
+}
+
+/* header */
+.head {
+    height: 70px;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    background-color: #EFE3D5;
+    position: fixed;
+    top: 0;
+
+
+}
+
+
+.left {
+    height: inherit;
+    width: 20%;
+
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.logo {
+    height: 30px;
+    width: 40%;
+    margin-right: 5px;
+
+}
+
+.mid {
+    height: inherit;
+    width: 65%;
+
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(33, 37, 41);
+
+}
+
+.right {
+    height: inherit;
+    width: 15%;
+    /* border: 2px solid green; */
+    border-bottom-left-radius: 25px;
+}
+
+.nav {
+    text-decoration: none;
+    font-family: Montserrat-Medium;
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 21px;
+    color: rgb(33, 37, 41);
+}
+
+.nav:hover {
+    color: #F16341;
+}
+
+/* main */
+.poster1 {
+    height: 450px;
+    width: 80%;
+    /* border: 2px solid brown; */
+    margin: 90px auto;
+}
+
+.logo2 {
+    height: 450px;
+    width: 100%;
+}
+
+.story {
+    height: 500px;
+    width: 70%;
+    /* border: 2px solid blue; */
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.left1 {
+    height: 450px;
+    width: 45%;
+    /* background-color: yellow; */
+    border-radius: 25px;
+
+}
+
+.logo3 {
+    height: inherit;
+    width: 100%;
+    border-radius: 25px;
+}
+
+.right1 {
+    height: 450px;
+    width: 45%;
+    /* background-color: red; */
+    padding: 40px;
+    color: rgb(33, 37, 41);
+}
+
+.head1 {
+    color: orangered;
+}
+
+.para {
+    margin-top: 15px;
+    line-height: 25px;
+}
+
+.but1 {
+    height: 30px;
+    width: 30%;
+    background-color: #335558;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 5px 5px orangered;
+    border: none;
+    color: white;
+}
+
+.shop {
+    height: 500px;
+    width: 90%;
+    /* border: 2px solid red; */
+    margin: 30px auto;
+    color: rgb(33, 37, 41);
+}
+
+.head2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.up {
+    height: 200px;
+    width: 80%;
+    /* border: 2px solid black; */
+    display: flex;
+    margin: 10px auto;
+
+
+
+}
+
+.shop1 {
+    height: 200px;
+    width: 50%;
+    /* background-color: gray; */
+    display: flex;
+    /* border: 2px solid black; */
+    border-radius: 20px;
+    background-color: #F8ECDC;
+}
+
+.img1 {
+    height: 180px;
+    width: 40%;
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.cof {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.shop2 {
+    height: 200px;
+    width: 50%;
+    /* background-color: rgb(0, 0, 0); */
+    /* border: 2px solid black; */
+    display: flex;
+    border-radius: 20px;
+    margin-left: 10px;
+    background-color: #F8ECDC;
+}
+
+.down {
+    height: 200px;
+    width: 80%;
+    display: flex;
+    margin: 10px auto;
+}
+
+.poster2 {
+    height: 450px;
+    width: 70%;
+    /* border: 2px solid brown; */
+    margin: 10px auto;
+
+
+}
+
+.logo4 {
+    height: inherit;
+    width: 100%;
+    border-radius: 25px;
+    border-radius: 20px;
+}
+
+
+.award {
+    height: 450px;
+    width: 70%;
+    /* border: 2px solid gold; */
+    margin: 10px auto;
+}
+
+/* store */
+body {
+    background-color: #EEE2D4;
+    font-family: Montserrat-Medium;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: rgb(33, 37, 41);
+}
+
+.store {
+    height: 500px;
+    width: 90%;
+    margin: 100px auto;
+    border: 2px solid red;
+
+}
+
+.store1 {
+    height: 600px;
+    width: 80%;
+    border: 2px solid black;
+    margin: 120px auto;
+}
+
+.parent1 {
+    height: 450px;
+    width: 90%;
+
+    margin: 20px auto;
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+
+}
+
+.store1 h1 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.opt {
+    height: 30px;
+    width: 10%;
+    text-indent: 10px;
+    border-radius: 5px;
+    background-color: white;
+    color: rgb(66, 61, 61);
+}
+
+.section {
+    height: 50px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+
+}
+
+.but7 {
+    height: 30px;
+    width: 10%;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #F16341;
+    border: none;
+    color: wheat;
+
+
+}
+
+.left7 {
+    height: 400px;
+    width: 55%;
+    /* border: 2px solid black; */
+    margin: 10px auto;
+}
+
+.right7 {
+    height: 400px;
+    width: 35%;
+
+    margin: 10px auto;
+
+}
+
+.map {
+    height: inherit;
+    width: 100%;
+}
+
+.one {
+    height: 50px;
+    width: 90%;
+    border-radius: 5px;
+    margin: 15px 15px;
+    display: flex;
+    background-color: #F5F5F5;
+}
+
+.left8 {
+    height: inherit;
+    width: 80%;
+    padding: 5px;
+}
+
+.right8 {
+    height: inherit;
+    width: 20%;
+    padding: 5px;
+
+}
+/* media query */
+@media (max-width: 576px) {
+
+    .head {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .left, .mid, .right {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        margin: 5px 0;
+    }
+
+    .mid {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav {
+        font-size: 14px;
+    }
+    .poster1 {
+        width: 95%;
+        margin-top: 120px;
+    }
+    .story {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+    }
+
+    .left1, .right1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .right1 {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .but1 {
+        width: 50%;
+    }
+    .up, .down {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+    }
+
+    .shop1, .shop2 {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 10px 0;
+        height: auto;
+    }
+
+    .img1 {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .parent1 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left7, .right7 {
+        width: 100%;
+        height: auto;
+    }
+
+    .section {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .opt, .but7 {
+        width: 60%;
+    }
+    .poster2{
+        display: none;
+    }
+    
+    .foot {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        margin-top: 200px;
+    }
+    
+
+    .left5, .right5 {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .right5 {
+        flex-direction: column;
+        flex-wrap: wrap;
+       
+        gap: 20px;
+        margin-top: 400px;
+        /* background-color: red; */
+    }
+    .m12{
+        color: black;
+    }
+    .lg {
+        
+        display: none;
+    }
+    /* storelocator */
+    .main2{
+        height: fit-content;
+        width: 100%;
+        margin-top: 150px;
+        
+    }
+    .store1 h1{
+        margin-bottom: 20px;
+    }
+    .section{
+        height: auto;
+    }
+    .parent1{
+        height:auto;
+        /* background-color: red; */
+    }
+    .left7{
+        height: auto;
+        
+    }
+    .right7, .one{
+        height: fit-content;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer */
+.foot {
+    height: 400px;
+    width: 100%;
+    background-color: #4C3935;
+    display: flex;
+
+    font-family: Montserrat-Medium;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 21px;
+    color: white;
+}
+
+.m12 {
+    color: #F16341;
+}
+
+.left5 {
+    height: 400px;
+    width: 30%;
+    /* border: 2px solid red; */
+
+}
+
+.lg {
+    height: 80px;
+    width: 250px;
+    margin-top: 25px;
+    margin-left: 120px;
+}
+
+.right5 {
+    height: 400px;
+    width: 70%;
+    /* border: 2px solid green; */
+    padding: 50px;
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+
+.logo6 {
+    height: inherit;
+    width: 100%;
+}
